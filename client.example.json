@@ -1,0 +1,9 @@
+{
+  "host": "push.lovel2.site",
+  "port": 8443,
+  "username": "your_username",
+  "password": "your_password",
+  "ca_cert": "./ca.crt",
+  "channels": ["market", "order", "tran"],
+  "output_file": "level2.jsonl"
+}
